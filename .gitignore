@@ -1,0 +1,11 @@
+.DS_Store
+__pycache__/
+*.blend1
+*.blend2
+*.mp4
+*.mkv
+*.so
+/out/
+/build/*
+!/build/lib_*.blend
+/assets/models/
